@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aristotle ApS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .bg-hero {
+      background: radial-gradient(1200px 600px at 20% -10%, rgba(34,197,94,0.25), transparent),
+                  radial-gradient(1000px 500px at 100% 0%, rgba(59,130,246,0.35), transparent),
+                  linear-gradient(135deg, #0f172a 0%, #0b3b66 40%, #065f46 100%);
+    }
+    .bg-section {
+      background: linear-gradient(135deg, rgba(59,130,246,0.08), rgba(34,197,94,0.08));
+    }
+    .grid-overlay {
+      background-image: linear-gradient(rgba(255,255,255,0.06) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(255,255,255,0.06) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+    .glow { position:absolute; width:300px; height:300px; border-radius:50%; filter:blur(80px); opacity:.4; }
+    .glow-blue { background:#3b82f6; top:-50px; right:-50px; }
+    .glow-green { background:#22c55e; bottom:-50px; left:-50px; }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+<div class="fixed bottom-4 right-4 z-50">
+  <a href="#cases" class="bg-blue-600 text-white px-5 py-3 rounded-full shadow-lg hover:bg-blue-700">
+    See Case Studies
+  </a>
+</div>
+
+<header class="bg-white/90 backdrop-blur shadow fixed w-full z-40">
+  <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+    <h1 class="text-xl font-bold">Aristotle ApS</h1>
+    <nav class="space-x-6 text-sm flex items-center">
+      <a href="#services" class="hover:text-blue-600">Services</a>
+      <a href="#cases" class="hover:text-blue-600">Cases</a>
+      <a href="#about" class="hover:text-blue-600">About</a>
+      <span class="ml-6 font-medium text-gray-700" id="phoneTop"></span>
+    </nav>
+  </div>
+</header>
+
+<section class="bg-hero text-white relative overflow-hidden">
+  <div class="grid-overlay absolute inset-0"></div>
+  <div class="glow glow-blue"></div>
+  <div class="glow glow-green"></div>
+
+  <div class="max-w-6xl mx-auto px-6 py-32 text-center relative">
+    <h2 class="text-4xl md:text-5xl font-bold mb-6">Enterprise Data Solution Delivered by a Strong Expert Network</h2>
+    <p class="text-lg text-gray-200 mb-6 max-w-2xl mx-auto">
+      Led by Ex-Microsoft Senior Data Architect, Aristotle ApS combines deep individual expertise with a curated network of senior professionals. Together, we deliver end-to-end solutions across architecture, engineering, and AI with enterprise-grade quality and accountability.
+    </p> 
+
+    <div class="flex justify-center gap-4 flex-wrap">
+      <a href="#cases" class="bg-white text-blue-700 px-6 py-3 rounded-lg shadow hover:bg-gray-100">
+        See Case Studies
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="py-16 bg-white">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+    <p class="text-gray-500 text-sm">Proven expertise & highlights</p>
+    <div class="mt-6 flex flex-col md:flex-row justify-center gap-6 md:gap-12 text-gray-700 font-semibold">
+      <span>Ex-Microsoft & 18+ years in data engineering & architecture</span>
+      <span>Enterprise-scale Azure Data Platform leadership</span>
+      <span>Hands-on with Databricks, Spark, Synapse & Fabric</span>
+      <span>Scalable team setup tailored to project complexity</span>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="py-20 bg-section">
+  <div class="max-w-6xl mx-auto px-6">
+    <h3 class="text-2xl font-bold text-center mb-12">How We Help</h3>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-white p-6 rounded-2xl shadow">
+        <h4 class="font-semibold text-lg mb-3 text-blue-700">Azure Data Platform Modernization</h4>
+        <p class="text-gray-600 text-sm">Upgrade legacy systems into scalable, cost-efficient Azure data platforms with full end-to-end architecture.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow">
+        <h4 class="font-semibold text-lg mb-3 text-green-700">Enterprise Architecture</h4>
+        <p class="text-gray-600 text-sm">Design robust data architecture aligned with long-term business strategy and compliance requirements.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow">
+        <h4 class="font-semibold text-lg mb-3 text-blue-700">Analytics & AI Enablement</h4>
+        <p class="text-gray-600 text-sm">Implement pipelines, models, and frameworks that unlock advanced analytics and AI capabilities.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cases" class="py-20 bg-white">
+  <div class="max-w-6xl mx-auto px-6">
+    <h3 class="text-2xl font-bold text-center mb-12">Proven Results</h3>
+    <div class="grid md:grid-cols-2 gap-8">
+      <div class="p-6 border rounded-2xl">
+        <h4 class="font-semibold mb-2">Fabric Greenfield Implementation - Finance</h4>
+        <p class="text-sm text-gray-600">Delivered a scalable, cost-efficient Fabric data platform with medallion architecture and reusable pipelines, meeting regulatory and business needs.</p>
+      </div>
+      <div class="p-6 border rounded-2xl">
+        <h4 class="font-semibold mb-2">Enterprise Data Warehouse Re-Architecture</h4>
+        <p class="text-sm text-gray-600">Resolved critical production issues and improved long-term flexibility for large enterprise data platforms.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="py-20 bg-section">
+  <div class="max-w-4xl mx-auto px-6 text-center">
+    <h3 class="text-2xl font-bold mb-6">About Aristotle ApS</h3>
+    <p class="text-gray-600">
+      Aristotle ApS is a senior-led boutique practice that combines individual expertise with a curated network of experienced data, cloud, and AI professionals. This model allows us to assemble the right team for each project, ensuring both depth and flexibility in delivery.
+    </p>
+    <div class="mt-8 text-gray-700">
+      <p class="font-semibold">Contact</p>
+      <p>Email: <a href="mailto:dya@aristotle.dk" class="text-blue-600">dya@aristotle.dk</a></p>
+      <p>Mobile: <span id="phone"></span></p>
+    </div>
+  </div>
+</section>
+
+<script>
+  (function(){
+    const encoded = "KzQ1IDYwIDg2IDk3IDUz";
+    const decoded = atob(encoded);
+    const chars = decoded.split('');
+    let out = '';
+    for (let i = 0; i < chars.length; i++) {
+      out += chars[i];
+    }
+    document.getElementById('phone').innerText = out;
+    document.getElementById('phoneTop').innerText = out;
+  })();
+</script>
+
+<footer class="bg-white border-t">
+  <div class="max-w-6xl mx-auto px-6 py-6 text-center text-sm text-gray-500">
+    © 2026 Aristotle ApS. All rights reserved.
+  </div>
+</footer>
+
+</body>
+</html>
